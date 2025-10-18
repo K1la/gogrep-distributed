@@ -1,0 +1,8 @@
+Hello world
+alpha
+beta
+gamma
+HELLO again
+delta
+no match
+error: something
